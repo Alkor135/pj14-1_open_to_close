@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp /c/Users/Alkor/VSCode/pj14_rss_news_oil_gaz_embeded/CLAUDE.md /c/Users/Alkor/VSCode/pj14_rss_news_oil_gaz_embeded/run_all.py /c/Users/Alkor/VSCode/pj14_rss_news_oil_gaz_embeded/run_enb_sim_an.py /c/Users/Alkor/VSCode/pj14_rss_news_oil_gaz_embeded/html_open.py /c/Users/Alkor/VSCode/pj14-1_open_to_close/)",
+      "Bash(cp /c/Users/Alkor/VSCode/pj14_rss_news_oil_gaz_embeded/.gitignore /c/Users/Alkor/VSCode/pj14-1_open_to_close/.gitignore)",
+      "Bash(cp /c/Users/Alkor/VSCode/pj14_rss_news_oil_gaz_embeded/requirements.txt /c/Users/Alkor/VSCode/pj14-1_open_to_close/requirements.txt)",
+      "Bash(cp *)",
+      "Bash(find /c/Users/Alkor/VSCode/pj14-1_open_to_close -type d '\\(' -name log -o -name plots -o -name __pycache__ '\\)' -not -path '*/.git/*' -not -path '*/.venv/*' -exec rm -rf '{}' +)",
+      "Bash(find /c/Users/Alkor/VSCode/pj14-1_open_to_close '\\(' -name '*.pkl' -o -name '*.xlsx' -o -name '*.png' -o -name '*.html' '\\)' -not -path '*/.git/*' -not -path '*/.venv/*' -delete)"
+    ]
+  }
+}
